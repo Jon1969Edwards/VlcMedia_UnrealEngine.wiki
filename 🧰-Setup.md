@@ -5,8 +5,10 @@
 Clone or copy the plugin folder into your project:
 
 YourProject/
-└── Plugins/
-└── VlcMedia/
+
+     └── Plugins/
+
+          └── VlcMedia/
 
 perl
 Copy
