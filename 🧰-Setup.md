@@ -10,10 +10,6 @@ YourProject/
 
      └── VlcMedia/
 
-sql
-Copy
-Edit
-
 After packaging, your plugin folder should look like:
 
 VlcMedia/
