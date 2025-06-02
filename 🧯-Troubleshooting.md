@@ -1,38 +1,38 @@
 
 ---
 
-### 🧯 `Troubleshooting`
+### `Troubleshooting.md`
 
-```markdown
-# Troubleshooting
+```md
+# 🧯 Troubleshooting
 
-## 🔌 Plugin Not Found
+## ❌ Plugin Not Found
 
-Make sure:
-- Plugin folder is named **VlcMedia**
-- `.uplugin` is in that folder
-- It's inside `/Plugins/` in your project
+- Folder must be named `VlcMedia`
+- `.uplugin` file must be inside that folder
+- The folder must be inside `/Plugins/` in your project
 
-## 🧊 Editor Freezes
+---
 
-You're likely accessing the MediaTexture from the **Render Thread**.
-
-**Fix**: Wrap texture updates inside `ENQUEUE_RENDER_COMMAND` in `FVlcMediaPlayer::DisplayCallback`.
-
-## 🕳️ Black Screen
+## 🖥️ Black Screen?
 
 Check:
-- Your Material uses **Emissive Color**
-- Texture is applied as **Param2D**
-- Material is assigned at runtime
 
-## 🪵 Enable Logging
+- Material uses **Emissive Color**
+- Texture is assigned dynamically
+- MediaPlayer is actually playing
 
-In `VlcMediaModule.cpp`:
+---
+
+## 🧊 Editor Freezes?
+
+You may be accessing the MediaTexture from the render thread.
+
+**Fix:**  
+Wrap texture access in C++ like so:
 
 ```cpp
-#if UE_BUILD_DEBUG
-Args.Add("--file-logging");
-Args.Add("--verbose=3");
-Args.Add("--logfile=" + FPaths::Combine(FPaths::ProjectLogDir(), TEXT("vlc_debug.log")));
-#endif
+ENQUEUE_RENDER_COMMAND(FSafeUpdate)(
+[](FRHICommandListImmediate& RHICmd) {
+    // Safe texture access
+});
