@@ -49,3 +49,5 @@ Use a `Scalar Parameter` like `Intensity` for brightness control.
 ---
 
 > 💡 You can now assign this material to any static or skeletal mesh and play videos using the Media Player or stream dynamically.
+
+➡️ [Continue to Troubleshooting](https://github.com/Jon1969Edwards/VlcMedia_UnrealEngine/wiki/%F0%9F%A7%AF-Troubleshooting)
