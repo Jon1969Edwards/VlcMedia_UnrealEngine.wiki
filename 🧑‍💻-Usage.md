@@ -48,7 +48,7 @@ UTexture* VLTex = UVlcBlueprintLibrary::GetVlcVideoTexture();
 DynMat->SetTextureParameterValue("MyPlayer_Video", VLTex);
 MyMesh->SetMaterial(0, DynMat);
 
-➡️ [Continue to Troubleshooting](https://github.com/Jon1969Edwards/VlcMedia_UnrealEngine/wiki/%F0%9F%A7%AF-Troubleshooting)
+➡️ [Continue to Material Setup](https://github.com/Jon1969Edwards/VlcMedia_UnrealEngine/wiki/%F0%9F%8E%A8-Material-Setup)
 
 
 
