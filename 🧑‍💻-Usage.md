@@ -40,3 +40,15 @@ BeginPlay
 ├── Bind MediaOpened Event
 ├── Open Source (Media Stream)
 └── On MediaOpened → Play()
+```
+To dynamically assign media texture to a mesh:
+
+UMaterialInstanceDynamic* DynMat = UMaterialInstanceDynamic::Create(MyMaterial, this);
+UTexture* VLTex = UVlcBlueprintLibrary::GetVlcVideoTexture();
+DynMat->SetTextureParameterValue("MyPlayer_Video", VLTex);
+MyMesh->SetMaterial(0, DynMat);
+
+➡️ [Continue to Troubleshooting](https://github.com/Jon1969Edwards/VlcMedia_UnrealEngine/wiki/%F0%9F%A7%AF-Troubleshooting)
+
+
+
