@@ -1,4 +1,4 @@
-# 📚 Pages
+## 📚 Pages
 
 - [🏠 Home](Home)
 - [🛠️ Setup](Setup)
