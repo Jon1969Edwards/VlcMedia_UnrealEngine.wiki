@@ -1,4 +1,3 @@
-
 ---
 
 ### `Troubleshooting.md`
@@ -36,3 +35,13 @@ ENQUEUE_RENDER_COMMAND(FSafeUpdate)(
 [](FRHICommandListImmediate& RHICmd) {
     // Safe texture access
 });
+🐞 Enable Logging (C++)
+Inside VlcMediaModule.cpp:
+
+#if UE_BUILD_DEBUG
+Args.Add("--file-logging");
+Args.Add("--verbose=3");
+Args.Add("--logfile=" + FPaths::Combine(FPaths::ProjectLogDir(), TEXT("vlc_debug.log")));
+#endif
+
+---
