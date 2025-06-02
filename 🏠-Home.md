@@ -1,4 +1,4 @@
-# 🏠 Welcome to VlcMedia_UnrealEngine
+# Welcome to VlcMedia_UnrealEngine
 
 This plugin brings high-performance video playback to Unreal Engine using **libVLC**. It supports streaming, local playback, and works out-of-the-box with both C++ and Blueprint.
 
