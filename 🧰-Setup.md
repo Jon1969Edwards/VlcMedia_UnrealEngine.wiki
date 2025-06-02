@@ -1,40 +1,48 @@
-# Plugin Setup
+# 🔧 Setup
 
-## 🔧 1. Install the Plugin
+## 📁 1. Install the Plugin
 
-Clone or copy the plugin folder into your project:
+Copy or clone the plugin into your project’s `Plugins/` folder:
 
 YourProject/
 
      └── Plugins/
 
-          └── VlcMedia/
+     └── VlcMedia/
 
-perl
+sql
 Copy
 Edit
 
-Then restart the Unreal Editor.
+After packaging, your plugin folder should look like:
 
-## 🧱 2. Generate Project Files
+VlcMedia/
 
-Right-click your `.uproject` → *Generate Visual Studio project files*
+     ├── Binaries/
 
-Then open the `.sln` and build the project in Visual Studio.
+     ├── Build/
 
-## 🔌 3. C++ Module Setup
+     ├── Config/
 
-In your `.Build.cs` file:
+     ├── Content/
 
-```csharp
-PublicDependencyModuleNames.AddRange(new string[] { "VlcMedia" });
-In your C++ files:
+     │   ├── BP_TV.uasset
 
-cpp
-Copy
-Edit
-#include "VlcBlueprintLibrary.h"
-#include "VlcMediaTexture.h"
-```
+     │   └── (Any other media/player assets)
 
-➡️ Continue to [Usage](Usage)
+     ├── Resources/
+
+     ├── VlcMedia.uplugin
+
+     └── README.md
+
+
+> 💡 Restart Unreal Editor after copying.
+
+---
+
+## ✅ No C++ Required
+
+This plugin is precompiled. You **do not** need to build or generate project files unless using custom C++ integration.
+
+➡️ [Continue to Usage](https://github.com/Jon1969Edwards/VlcMedia_UnrealEngine/wiki/%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB-Usage)
