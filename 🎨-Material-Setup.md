@@ -10,7 +10,7 @@ Create a dynamic material that can display streamed or local video using the plu
 
 ## 🧩 Material Graph Example
 
-![Material Graph](../../docs/MaterialGraph.png)
+![Material Graph](https://raw.githubusercontent.com/Jon1969Edwards/VlcMedia_UnrealEngine/main/docs/MaterialGraph.png)
 
 ### 📦 Required Nodes
 
