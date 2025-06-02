@@ -1,47 +1,42 @@
+# 🚀 Plugin Usage
 
-```markdown
-# Plugin Usage
+## 🎬 BP_TV Setup
 
-## 📘 Blueprint Setup
+Use the included `BP_TV` Blueprint to automatically load and play a media stream at runtime. It includes:
+
+- MediaPlayer
+- MediaSoundComponent
+- Channel list array
+- Index-based switching
+- Autoplay logic
+
+### 📷 Blueprint Preview
+
+![BP_TV AutoPlay](https://raw.githubusercontent.com/Jon1969Edwards/VlcMedia_UnrealEngine/main/docs/BP_TV_AutoPlay.png)
+
+---
+
+## 🛠️ Create Your Own Setup
 
 ### ✅ Create Media Assets
-1. Right-click → *Media → Media Player*
-   - ✔ “Video output Media Texture”
-2. Name them `MyPlayer` and `MyPlayer_Video`
 
-### 🎨 Create Material
-1. Right-click → *Material*
-2. Set it to **Unlit**
-3. Plug `MyPlayer_Video` into the **Emissive Color**
-4. Add scalar param for intensity if desired
+1. Right-click → Media → Media Player  
+2. Enable video output → creates MediaTexture  
+3. Name them (e.g., `MyPlayer`, `MyPlayer_Video`)
 
-### 🔧 Blueprint Flow
+### 🎨 Create a Material
 
-- On `BeginPlay`:
-  - Open Source on `MediaPlayer`
-  - Create Dynamic Material Instance from your TV mesh
-  - Set texture param `MyPlayer_Video` using **Get Vlc Video Texture**
-  - Assign material to TV mesh
+1. Right-click → Material  
+2. Plug `MyPlayer_Video` into **Emissive Color**  
+3. Add scalar param for intensity if needed  
+4. Apply to mesh or screen
 
+---
 
-```
+## 🧠 Blueprint Flow (Custom)
+
+```text
 BeginPlay
-
-     └─ Open Source (Media Player)
-
-          └─ Create Dynamic Material Instance
-
-               ├─ Set Texture Parameter Value (MyPlayer_Video)
-
-                    └─ Set Material
-```
-
-## 💻 C++ Example
-cpp
-UMaterialInstanceDynamic* DynMat = UMaterialInstanceDynamic::Create(Material, this);
-UTexture* VlcTex = UVlcBlueprintLibrary::GetVlcVideoTexture();
-DynMat->SetTextureParameterValue("MyPlayer_Video", VlcTex);
-MyMesh->SetMaterial(0, DynMat);
-```
-
-➡️ Continue to [Troubleshooting](Troubleshooting)
+├── Bind MediaOpened Event
+├── Open Source (Media Stream)
+└── On MediaOpened → Play()
