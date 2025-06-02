@@ -13,4 +13,4 @@ This plugin brings high-performance video playback to Unreal Engine using **libV
 - 🖥️ Ideal for TVs, displays, billboards, HUDs  
 - 🧩 Works with Windows (Win64)  
 
-➡️ [Continue to Setup](Setup)
+➡️ [Continue to Setup](https://github.com/Jon1969Edwards/VlcMedia_UnrealEngine/wiki/%F0%9F%A7%B0-Setup)
